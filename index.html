@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Pokémon Type Quiz</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="page">
+
+    <div class="hero">
+        <h1>Pokémon Type Quiz</h1>
+        <p class="hero-text">Guess each Pokémon's type before the timer runs out. Get it wrong or run out of time and you lose a life!</p>
+    </div>
+
+    <div class="container">
+
+        <div class="score-box">
+            <div id="score">Score: 0</div>
+            <div id="highScore">High Score: 0</div>
+            <div id="lives">❤️❤️❤️</div>
+        </div>
+
+        <div class="difficulty">
+            <label for="difficulty">Difficulty: </label>
+            <select id="difficulty">
+                <option value="easy">Easy (Gen 1)</option>
+                <option value="medium">Medium (Gen 1-4)</option>
+                <option value="hard">Hard (All)</option>
+            </select>
+        </div>
+
+        <div class="progress">
+            <div id="bar"></div>
+        </div>
+
+        <div id="timer">Time Left: 15</div>
+
+        <div id="loading" class="loading" style="display:none;">Loading...</div>
+        <div id="error" class="error" style="display:none;"></div>
+
+        <div class="pokemon-card">
+            <img id="pokemonImage" src="" alt="Pokémon" />
+            <h2 id="pokemonName">Loading...</h2>
+        </div>
+
+        <div id="options"></div>
+
+        <div id="result"></div>
+
+        <div class="buttons">
+            <button id="nextBtn" class="primary-btn" disabled>Next Pokémon</button>
+            <button id="restartBtn" class="restart-btn">Restart</button>
+        </div>
+
+    </div>
+
+    <div class="footer">Data from <a href="https://pokeapi.co" target="_blank">PokéAPI</a></div>
+
+</div>
+
+<script src="script.js?v=2" defer></script>
+</body>
+</html>

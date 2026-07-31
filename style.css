@@ -1,0 +1,225 @@
+body{
+    margin:0;
+    padding:0;
+    font-family:Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background:linear-gradient(135deg,#ffcb05,#3b4cca);
+    color:#1a202c;
+    min-height:100vh;
+}
+
+.page{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+}
+
+.hero{
+    background:linear-gradient(135deg, #4f7cff, #64d6ff);
+    color:white;
+    padding:40px 20px;
+    text-align:center;
+}
+
+.hero h1{
+    margin:0;
+    font-size:2.5rem;
+    letter-spacing:0.02em;
+}
+
+.hero-text{
+    max-width:640px;
+    margin:16px auto 0;
+    font-size:1rem;
+    line-height:1.7;
+    opacity:0.95;
+}
+
+.container{
+    width:100%;
+    max-width:540px;
+    margin:0 auto;
+    background:white;
+    border-radius:24px;
+    padding:28px;
+    box-shadow:0 24px 50px rgba(15, 23, 42, 0.12);
+    transform:translateY(-36px);
+    box-sizing:border-box;
+}
+
+.score-box{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:18px;
+    padding:14px 16px;
+    border-radius:18px;
+    background:linear-gradient(135deg, #f9fafb, #e2e8f0);
+    font-weight:700;
+    letter-spacing:0.01em;
+    gap:10px;
+}
+
+.difficulty{
+    margin:16px 0;
+    text-align:center;
+}
+
+#difficulty{
+    padding:10px;
+    font-size:16px;
+    border-radius:8px;
+}
+
+.progress{
+    height:15px;
+    background:#ddd;
+    border-radius:10px;
+    overflow:hidden;
+    margin-bottom:12px;
+}
+
+#bar{
+    height:15px;
+    width:0%;
+    background:green;
+    border-radius:10px;
+    transition:width 0.3s ease;
+}
+
+#timer{
+    text-align:center;
+    font-weight:700;
+    margin-bottom:12px;
+    color:#374151;
+}
+
+.pokemon-card{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:12px;
+    padding:18px 0;
+}
+
+img{
+    width:220px;
+    height:220px;
+    object-fit:contain;
+    border-radius:24px;
+    background:#f7fafc;
+    padding:16px;
+    box-shadow:0 18px 45px rgba(15, 23, 42, 0.08);
+}
+
+#options{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:12px;
+    margin-top:20px;
+}
+
+.option-btn{
+    padding:14px;
+    font-size:16px;
+    border:none;
+    border-radius:14px;
+    cursor:pointer;
+    background:#f1f5f9;
+    color:#1f2937;
+    transition:background 0.2s ease, transform 0.2s ease;
+}
+
+.option-btn:hover:not(:disabled){
+    background:#e2e8f0;
+    transform:translateY(-1px);
+}
+
+.option-btn:disabled{
+    cursor:not-allowed;
+    opacity:0.75;
+}
+
+#result{
+    margin-top:20px;
+    font-size:1.1rem;
+    font-weight:700;
+    color:#111827;
+    min-height:1.3em;
+    text-align:center;
+}
+
+.buttons{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    margin-top:20px;
+}
+
+button.primary-btn, button.restart-btn{
+    padding:14px 20px;
+    font-size:16px;
+    border:none;
+    border-radius:14px;
+    cursor:pointer;
+    background:#3b4cca;
+    color:white;
+    transition:transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+    box-shadow:0 16px 35px rgba(79, 124, 255, 0.22);
+}
+
+button.primary-btn:hover:not(:disabled), button.restart-btn:hover{
+    background:#2d3e9c;
+    transform:translateY(-1px);
+}
+
+button:disabled{
+    opacity:0.6;
+    cursor:not-allowed;
+}
+
+.loading{
+    text-align:center;
+    font-size:16px;
+    font-weight:bold;
+    padding:10px;
+    color:#374151;
+}
+
+.error{
+    color:red;
+    font-weight:bold;
+    margin:15px 0;
+    text-align:center;
+}
+
+.footer{
+    margin:0 auto 24px;
+    padding:18px 20px;
+    text-align:center;
+    color:#e2e8f0;
+    font-size:0.9rem;
+}
+
+.footer a{
+    color:#fff;
+}
+
+@media(max-width:600px){
+    .container{
+        width:92%;
+        padding:16px;
+    }
+    img{
+        width:170px;
+        height:170px;
+    }
+    .option-btn{
+        font-size:15px;
+        padding:12px;
+    }
+    .score-box{
+        flex-direction:column;
+        gap:8px;
+        text-align:center;
+    }
+}
